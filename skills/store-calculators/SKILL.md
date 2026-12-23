@@ -7,7 +7,7 @@ compatibility: Needs Node.js 18 or later. No packages, no network.
 
 # Store calculators
 
-17 sums that language models often get slightly wrong, done by code. Marketplace rates are for US sellers and were read from each marketplace's own pages on December 23, 2026.
+21 sums that language models often get slightly wrong, done by code. Marketplace rates are for US sellers and were read from each marketplace's own pages on December 23, 2026.
 
 ## Use it
 
@@ -41,6 +41,10 @@ node scripts/run.mjs etsy-fee-calculator price=40 ship=6 cost=14 post=7.2
 - `tiktok-shop-fee-calculator`: The referral fee and the creator’s cut, and what you keep.
 - `whatnot-fee-calculator`: Commission by category and sales, plus processing, on one sale.
 - `walmart-fee-calculator`: The referral fee by category, and what a sale leaves.
+- `card-break-calculator`: Spot price, fees and how many spots you must sell.
+- `whatnot-show-profit-calculator`: What one live show kept, and what that is an hour.
+- `poshmark-fee-calculator`: The flat $2.95 or the 20%, and what you keep.
+- `mercari-fee-calculator`: The 10% selling fee, on the shipping too.
 
 ## Rules
 
