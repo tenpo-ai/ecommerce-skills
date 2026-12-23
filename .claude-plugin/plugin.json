@@ -1,0 +1,21 @@
+{
+  "name": "ecommerce-skills",
+  "version": "1.0.0",
+  "description": "Fourteen free skills for people who run online stores: marketplace fees, reorders, ad audits, late suppliers, chargebacks, returns and the month end.",
+  "author": {
+    "name": "Tenpo AI",
+    "url": "https://www.tenpo.ai"
+  },
+  "homepage": "https://www.tenpo.ai/skills",
+  "license": "MIT",
+  "keywords": [
+    "ecommerce",
+    "shopify",
+    "amazon",
+    "etsy",
+    "tiktok-shop",
+    "inventory",
+    "claude-skills"
+  ],
+  "repository": "https://github.com/tenpo-ai/ecommerce-skills"
+}

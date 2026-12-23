@@ -1,0 +1,14 @@
+{
+  "name": "tenpo",
+  "description": "Free Claude skills for people who run online stores, by Tenpo AI.",
+  "owner": {
+    "name": "Tenpo AI"
+  },
+  "plugins": [
+    {
+      "name": "ecommerce-skills",
+      "source": "./",
+      "description": "Free skills for running an online store."
+    }
+  ]
+}
