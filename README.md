@@ -1,8 +1,8 @@
 # Ecommerce skills for Claude
 
-Fourteen free skills for people who run an online store on Shopify, Amazon, Etsy, eBay, TikTok Shop, Walmart or Whatnot. Each one is a page of plain instructions, and two come with scripts so the sums are worked out by code and not guessed.
+Twenty-six free skills for people who run an online store on Shopify, Amazon, Etsy, eBay, TikTok Shop, Whatnot, WooCommerce, Squarespace, Wix or BigCommerce. Each one is a page of plain instructions, and two come with scripts so the sums are worked out by code and not guessed.
 
-They read what you give them and hand back an answer. None of them changes an account, sends a message or places an order.
+They read what you give them and hand back an answer. They are written never to change an account, send a message or place an order without your clear yes.
 
 ## Try this first
 
@@ -37,6 +37,25 @@ No packages, no network, Node.js 18 or later. Run it with no arguments to see al
 | [black-friday-checklist](skills/black-friday-checklist) | "What do I need to do before Black Friday?" |
 | [shopify-moving-checklist](skills/shopify-moving-checklist) | "We are moving from WooCommerce to Shopify." |
 
+## One for each place you sell
+
+Each covers four everyday jobs, with the fees and limits of that platform. The [guides](https://www.tenpo.ai/claude) explain how to connect Claude to each one.
+
+| Skill | Ask it |
+|---|---|
+| [shopify-helper](skills/shopify-helper) | "Which discount paid for itself?" |
+| [amazon-sellers-helper](skills/amazon-sellers-helper) | "What will this old stock cost me?" |
+| [etsy-helper](skills/etsy-helper) | "What should I charge for this mug?" |
+| [ebay-helper](skills/ebay-helper) | "What's the most I should pay for this lens?" |
+| [whatnot-helper](skills/whatnot-helper) | "Which lots earn the most per minute?" |
+| [tiktok-shop-helper](skills/tiktok-shop-helper) | "What will run out first?" |
+| [woocommerce-helper](skills/woocommerce-helper) | "Where does checkout fail?" |
+| [squarespace-helper](skills/squarespace-helper) | "Make my packing list." |
+| [wix-helper](skills/wix-helper) | "Is 20% off still worth it?" |
+| [bigcommerce-helper](skills/bigcommerce-helper) | "Can this promotion hurt me?" |
+| [dropshipping-helper](skills/dropshipping-helper) | "Can this product ever pay?" |
+| [online-store-helper](skills/online-store-helper) | "What needs me today?" |
+
 ## Install
 
 **Claude Code, all of them:**
@@ -48,7 +67,7 @@ No packages, no network, Node.js 18 or later. Run it with no arguments to see al
 
 **Claude Code, one of them:** copy its folder into `~/.claude/skills`.
 
-**Claude app:** zip one skill's folder and upload it under Customize, Skills.
+**Claude app:** zip one skill's folder and upload it: Plugins, Add, Upload plugin. In the older layout it's under Customize, Skills.
 
 They are ordinary `SKILL.md` files, so other agents that read skills can use them too.
 
